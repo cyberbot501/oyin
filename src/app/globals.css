@@ -32,3 +32,34 @@ body { margin: 0; background: #f8f6f1; font-family: Arial, Helvetica, sans-serif
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; } }
 
 .resume-section { margin-top: 26px; } .resume-section h2 { margin: 0 0 10px; font-size: 11px; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; color: #77736d; } .resume-section h3 { margin: 10px 0; font-size: 15px; font-weight: 700; } .resume-section p, .resume-section li { color: #514c46; font-size: 13px; line-height: 1.75; } .resume-section ul { margin: 8px 0 0; padding-left: 20px; list-style: disc; }
+@media (max-width: 640px) {
+  .oyin-hero { min-height: auto; padding: 34px 16px 0; }
+  .hero-intro h1 { max-width: 100%; margin-top: 13px; font-size: clamp(42px, 11vw, 64px); line-height: .98; letter-spacing: -.065em; }
+  .hero-intro p { max-width: 300px; margin: 10px auto 0; font-size: 11px; line-height: 1.5; letter-spacing: .04em; }
+  .hero-stage { height: clamp(330px, 92vw, 390px); margin-top: 4px; }
+  .hero-orbit { bottom: -2px; width: min(82vw, 350px); height: 245px; }
+  .hero-portrait { bottom: 0; width: min(74vw, 285px); height: 100%; }
+  .hero-portrait img { object-position: center 20%; }
+  .hero-portrait span { bottom: 7px; font-size: 7px; }
+  .hero-chip { padding: 8px 10px; font-size: 9px; }
+  .chip-left { top: 26%; left: -3px; }
+  .chip-right { top: 18%; right: -3px; }
+  .chip-bottom { right: 1%; bottom: 11%; }
+  .hero-note { display: none; }
+  .hero-stats { min-height: 82px; }
+  .hero-stats strong { font-size: 24px; }
+  .hero-stats span { padding: 0 4px; font-size: 8px; }
+}
+@media (max-width: 380px) {
+  .hero-intro h1 { font-size: 40px; }
+  .hero-stage { height: 320px; }
+  .hero-portrait { width: 76vw; }
+  .chip-left { top: 24%; }
+  .chip-right { top: 16%; }
+  .chip-bottom { display: none; }
+}
+@media (max-width: 640px) {
+  .hero-note { display: block; left: 4px; bottom: 7%; max-width: 145px; color: #fff; font-size: 10px; line-height: 1.45; text-shadow: 0 1px 5px rgba(0,0,0,.8); }
+}
+.hero-intro p { white-space: nowrap; }
+@media (max-width: 640px) { .hero-intro p { max-width: none; font-size: clamp(8px, 2.65vw, 11px); letter-spacing: .015em; } }
