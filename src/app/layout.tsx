@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "OYIN Creative Studio | Creativity that connects",
+  title: "OYIN. | Creative Studio",
   description:
     "Creative storytelling, digital experiences and strategic content for brands ready to stand out. Led by Oyindamola Ajuwon in Nigeria.",
   openGraph: {
